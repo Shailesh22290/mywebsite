@@ -152,8 +152,9 @@ export const theses = {
         note: 'Submitted to Nature Cities (Nature Portfolio). Shailesh Kachhi, Vaibhav Kumar.',
       },
       {
-        title: 'Part 3: UrbanSG-QA',
-        text: 'An LLM agent for grounded spatial question answering over scene graphs built from Indian mobile LiDAR, with a 500-question benchmark (UrbanSG-IND).',
+        title: 'Part 3: Talk to a City Scan, Language-Driven Querying and Generative Editing of Urban LiDAR',
+        text: 'Ask a 3D street scan questions in plain English or Hinglish, and edit it the same way: "how many electric poles are on the left side of lane 3?" or "add a tree in the empty space beside that building". A locally hosted LLM agent (Qwen3-30B-A3B via vLLM) answers by running exact queries over a scene database of 26,699 objects and 224,873 relations built from BhopalMLS, KeralaMLS and ChandigarhMLS. A 22 M-parameter flow-matching diffusion transformer, conditioned on class, box, scanner view and the surrounding real points, generates new objects that fit the scan, and a masked set transformer decides where they should go. So far: 96.8 % on a 434-question template benchmark (vs 18.9 % scene-as-text and 18.0 % BM25 retrieval), scene context lowers remove-and-regenerate Chamfer error by 12.7 %, and 20 / 24 held-out edit commands execute correctly.',
+        note: 'Ongoing. Target venue: ICML 2027 (submission January 2027).',
       },
     ],
     presentations: [],

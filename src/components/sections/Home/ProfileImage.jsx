@@ -16,7 +16,8 @@ const ProfileImage = ({
     small: 'w-12 h-12',
     medium: 'w-24 h-24',
     large: 'w-56 h-56',
-    xlarge: 'w-64 h-64'
+    xlarge: 'w-64 h-64',
+    hero: 'w-28 h-28 sm:w-48 sm:h-48 lg:w-56 lg:h-56'
   };
 
   const handleImageLoad = () => {

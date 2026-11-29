@@ -269,7 +269,11 @@ const PointCloud = ({ onReady }) => {
       mouse.x = ((e.clientX - r.left) / r.width - 0.5) * 2;
       mouse.y = ((e.clientY - r.top) / r.height - 0.5) * 2;
     };
+    // Phones: a finger moving over the page (including while scrolling) steers the view too.
+    const onTouch = (e) => e.touches[0] && onMove(e.touches[0]);
     window.addEventListener('pointermove', onMove);
+    window.addEventListener('touchmove', onTouch, { passive: true });
+    window.addEventListener('touchstart', onTouch, { passive: true });
 
     // Skip GPU work while the scan is off screen.
     let visible = false;
@@ -316,6 +320,8 @@ const PointCloud = ({ onReady }) => {
     return () => {
       cancelAnimationFrame(raf);
       window.removeEventListener('pointermove', onMove);
+      window.removeEventListener('touchmove', onTouch);
+      window.removeEventListener('touchstart', onTouch);
       themeObserver.disconnect();
       viewObserver.disconnect();
       sizeObserver.disconnect();

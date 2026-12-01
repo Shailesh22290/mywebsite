@@ -5,7 +5,7 @@ import ProfileImage from '../Home/ProfileImage';
 import { personalDetails } from '@/data/personal';
 
 const EMAIL = personalDetails.email;
-const CV = 'https://drive.google.com/file/d/1B3kt2UmzN5Z-iFPcgcocShfnOTpMjVHi/view?usp=sharing';
+const CV = 'https://drive.google.com/file/d/13upt1vtNUoWFxyFG_Zq_3TUraD5HHJdz/view?usp=sharing';
 
 const A = ({ href, children }) =>
   href.startsWith('/') ? (
